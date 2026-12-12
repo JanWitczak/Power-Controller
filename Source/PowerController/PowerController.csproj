@@ -2,18 +2,18 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<OutputType>Library</OutputType>
-		<TargetFramework>net48</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<Deterministic>true</Deterministic>
 		<Configuration>Release</Configuration>
 		<DebugType>embedded</DebugType>
 		<Optimize>true</Optimize>
 		<IsPublishable>true</IsPublishable>
-		<PublishDir>../../1.6/Assemblies</PublishDir>
+		<PublishDir>../../1.7/Assemblies</PublishDir>
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.*" />
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.*" />
 		<PackageReference Include="Lib.Harmony" Version="2.4.*" />
 	</ItemGroup>
 </Project>
